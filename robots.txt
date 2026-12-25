@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amal-chd.github.io/puzlume-legal/sitemap.xml
